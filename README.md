@@ -1,5 +1,7 @@
 # Run Windows 11 in a VM with Asahi
 
+Credits on: https://discussion.fedoraproject.org/u/aykevl
+
 Helper repository to quickly start up a windows 11 vm in an arm linux host.
 
 - Download win-arm.iso from https://www.microsoft.com/en-us/evalcenter/download-windows-11-iot-enterprise-ltsc-eval
