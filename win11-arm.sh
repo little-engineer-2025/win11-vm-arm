@@ -69,7 +69,7 @@ start_win11() {
   # https://www.qemu.org/docs/master/system/devices/virtio-gpu.html
   taskset -c "$performance_cores" \
     qemu-system-aarch64 \
-      -display sdl,gl=on \
+      -display sdl,gl=off \
       -cpu host \
       -M virt \
       -enable-kvm \
@@ -78,9 +78,6 @@ start_win11() {
       -bios "${QEMU_EFI_FD_PATH}" \
       -hda "${QEMU_DISK}" \
       -device qemu-xhci \
-      \
-      -display spice-app,gl=on \
-      \
       -device usb-storage,drive=virtio-drivers \
       -drive if=none,id=virtio-drivers,format=raw,media=cdrom,file=virtio-win.iso \
       -object rng-random,filename=/dev/urandom,id=rng0 \
